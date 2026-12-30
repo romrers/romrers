@@ -42,5 +42,5 @@ Toplu taşıma araçlarını bekleyerek puan kazandıran oyunlaştırma projesi 
 - **Oyun Motorlu:** Unity (C#)
 - **Arayüz Tasarımı & Prototip:** Figma
 - **Çizim:** Blender, Pixel Art
-- **Görsel Düzenleme: Affinity
+- **Görsel Düzenleme:** Affinity
 - **Version Control:** Git, GitHub
