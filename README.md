@@ -1,8 +1,8 @@
 
-<h1 align="center">Hi 👋, I'm Ömer Faruk</h1>
+<h1 align="center">Merhaba 👋, Ben Ömer Faruk</h1>
 
 <p align="center">
-  <b>🎮 Game Developer & Designer • 🎨 UI/UX Designer • ✨ Pixel Artist</b>
+  <b>🎮 Oyun Geliştirici & Tasarımcı • 🎨 UI/UX Tasarımı • ✨ Pixel Çizer</b>
 </p>
 
 <p align="center">
