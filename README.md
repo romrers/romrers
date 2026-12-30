@@ -1,7 +1,7 @@
-## Selam, ben Ömer👋
+<h1 align="center">Hi 👋, I'm Ömer Faruk</h1>
 
 Oyun Geliştiriciyim <br>
-Oyun geliştirme süreçlerinin özellikle **2D Piksel Art** süreçleriyle ilgileniyorum. <br>
+Oyun Geliştirme 🎮️ • Arayüz Tasarımı 🎨 • Pixel Art ✨ • <br>
 
 
 ## Kullandığım Yazılımlar
