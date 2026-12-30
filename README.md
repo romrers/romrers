@@ -27,6 +27,7 @@ Toplu taşıma araçlarını bekleyerek puan kazandıran oyunlaştırma projesi 
 <img width=40% alt="your name afiş" src="https://github.com/user-attachments/assets/4f7fd277-40c1-4aac-9dca-72b11d02c653" />
 <img width=40% alt="Genshin Impact Afiş" src="https://github.com/user-attachments/assets/3b509729-ba7d-46d7-8789-4f240a4509b6" /> 
 </p>
+
 ### 🪄 Arayüz Tasarımları & Düzenlemeleri
 <p align="center">
 <img width=45% alt="Uzay temalı arayüz tasarımı" src="https://github.com/user-attachments/assets/5a44bb3d-ecce-431a-854d-02c59e55b0ff" />
