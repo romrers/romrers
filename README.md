@@ -18,11 +18,17 @@
 Çizimleri bana ait olan 2 Boyutlu kafe yönetim simülasyon oyunu
 - ➡️ [https://keddyy.itch.io/rainy-cafe]
 
-### 🚌 Waitly Prototip
+### 🚌 Waitly
 Toplu taşıma araçlarını bekleyerek puan kazandıran oyunlaştırma projesi prototipi
 - ➡️ [https://www.figma.com/design/Y0EfaKzC5L8L38zw7ELOKO/waitly-v.0.1?node-id=0-1&t=uzKEcWudlrcD7bRA-1]
 
-### 🪄 3D Modeling & Pixel Art
+### 🪄 Afiş Tasarımları
+<img width="2481" height="3508" alt="your name afiş" src="https://github.com/user-attachments/assets/4f7fd277-40c1-4aac-9dca-72b11d02c653" />
+<img width="2481" height="3508" alt="Genshin Impact Afiş" src="https://github.com/user-attachments/assets/3b509729-ba7d-46d7-8789-4f240a4509b6" />
+
+<img width="1920" height="1080" alt="Uzay temalı arayüz tasarımı" src="https://github.com/user-attachments/assets/5a44bb3d-ecce-431a-854d-02c59e55b0ff" />
+<img width="1920" height="1080" alt="Steam mağaza tasarım düzenlemesi" src="https://github.com/user-attachments/assets/6e7fcbe3-fd13-4c18-b5f8-04cc70c0f5df" />
+
 3D weapon props modeled in Blender (Staff of Homa, Frieren's Staff) and original pixel art assets & animations.
 - ➡️ [Behance veya Galeri Linkin]
 
@@ -32,5 +38,5 @@ Toplu taşıma araçlarını bekleyerek puan kazandıran oyunlaştırma projesi 
 
 - **Game Engines:** Unity (C#)
 - **Design & Prototyping:** Figma, UI/UX Design
-- **Art & 3D:** Blender, Pixel Art
+- **Art & 3D:** Blender, Pixel Art, Affinity
 - **Version Control:** Git, GitHub
