@@ -41,14 +41,7 @@ Oyun geliştirme süreçlerinin özellikle **2D Piksel Art** süreçleriyle ilgi
  <br>
  <br>
  
-## Hakkımda Diğer Bilgiler
-Selam, ben Ömer, 19 yaşındayım. Eskişehir Teknik Üniversitesi, Oyun Geliştirme ve Programlama programı mezunuyum.
-Bilgisayarda vakit geçirmeyi severim, genel olarak oyunlar oynar, diziler-animeler izlerim.
-<br>
-<br>
-<br>
-<br>
-<br>
+
 
 <!--
 **romrers/romrers** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
