@@ -40,6 +40,8 @@ Toplu taşıma araçlarını bekleyerek puan kazandıran oyunlaştırma projesi 
 <img width=30% alt="Sara walk buyuk" src="https://github.com/user-attachments/assets/2fe1592d-1ab0-4627-b19a-ea7d45390a39" />
   <img width=30% alt="buz cadısı idle buyuk " src="https://github.com/user-attachments/assets/938fa849-7b57-446f-b00b-50ae329ce67b" />
   <img width==30% alt="Kardan adam idle buyuk" src="https://github.com/user-attachments/assets/0ade6939-adaf-4b26-ac29-34a3d434f906" />
+  <img width=100% alt="Tofu idle buyuk" src="https://github.com/user-attachments/assets/0d0c1431-95a6-4d0b-a078-c367cafa85ee" />
+
 
 
 </p>
