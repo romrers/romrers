@@ -4,8 +4,8 @@
 <p align="center">
   <b>🎮 Oyun Geliştirici & Tasarımcı • 🎨 UI/UX Tasarımı • ✨ Pixel Çizim</b>
 </p>
-
-<p >
+ <br />
+<p align="center">
   Oyunlar , pixel art çizimler ve arayüz tasarımları yapıyorum.
   <br />
   
