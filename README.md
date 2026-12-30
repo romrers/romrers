@@ -37,9 +37,10 @@ Toplu taşıma araçlarını bekleyerek puan kazandıran oyunlaştırma projesi 
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Araçlar
 
-- **Game Engines:** Unity (C#)
-- **Design & Prototyping:** Figma, UI/UX Design
-- **Art & 3D:** Blender, Pixel Art, Affinity
+- **Oyun Motorlu:** Unity (C#)
+- **Arayüz Tasarımı & Prototip:** Figma
+- **Çizim:** Blender, Pixel Art
+- **Görsel Düzenleme: Affinity
 - **Version Control:** Git, GitHub
