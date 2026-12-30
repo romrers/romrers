@@ -1,3 +1,4 @@
+
 <h1 align="center">Hi 👋, I'm Ömer Faruk</h1>
 
 <p align="center">
@@ -34,7 +35,10 @@ Toplu taşıma araçlarını bekleyerek puan kazandıran oyunlaştırma projesi 
 <img width=45%  alt="Steam mağaza tasarım düzenlemesi" src="https://github.com/user-attachments/assets/6e7fcbe3-fd13-4c18-b5f8-04cc70c0f5df" />
 </p>
 
-
+### ✨ Pixel Art
+<p align="center">
+<img width=100% alt="Sara walk buyuk" src="https://github.com/user-attachments/assets/2fe1592d-1ab0-4627-b19a-ea7d45390a39" />
+</p>
 ---
 
 ## 🛠️ Araçlar
