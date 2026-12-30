@@ -37,7 +37,7 @@ Toplu taşıma araçlarını bekleyerek puan kazandıran oyunlaştırma projesi 
 
 ### ✨ Pixel Art
 <p align="center">
-<img width=100% alt="Sara walk buyuk" src="https://github.com/user-attachments/assets/2fe1592d-1ab0-4627-b19a-ea7d45390a39" />
+<img width=30% alt="Sara walk buyuk" src="https://github.com/user-attachments/assets/2fe1592d-1ab0-4627-b19a-ea7d45390a39" />
 </p>
 ---
 
