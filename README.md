@@ -16,11 +16,11 @@
 
 ### ☕ Rainy Cafe
 Çizimleri bana ait olan 2 Boyutlu kafe yönetim simülasyon oyunu
-- ➡️ [https://keddyy.itch.io/rainy-cafe]
+- ➡️ https://keddyy.itch.io/rainy-cafe
 
 ### 🚌 Waitly
 Toplu taşıma araçlarını bekleyerek puan kazandıran oyunlaştırma projesi prototipi
-- ➡️ [https://www.figma.com/design/Y0EfaKzC5L8L38zw7ELOKO/waitly-v.0.1?node-id=0-1&t=uzKEcWudlrcD7bRA-1]
+- ➡️ https://www.figma.com/design/Y0EfaKzC5L8L38zw7ELOKO/waitly-v.0.1?node-id=0-1&t=uzKEcWudlrcD7bRA-1
 
 ### 🪄 Afiş Tasarımları
 <p align="center">
