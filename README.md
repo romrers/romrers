@@ -1,59 +1,36 @@
 <h1 align="center">Hi 👋, I'm Ömer Faruk</h1>
 
-Oyun Geliştiriciyim <br>
-Oyun Geliştirme 🎮️ • Arayüz Tasarımı 🎨 • Pixel Art ✨ • <br>
+<p align="center">
+  <b>🎮 Game Developer & Designer • 🎨 UI/UX Designer • ✨ Pixel Artist</b>
+</p>
 
+<p align="center">
+  I design and develop games, user interfaces, and pixel-art experiences.
+  <br />
+  I'm passionate about UI/UX design (Figma), cozy games, and visual storytelling.
+</p>
 
-## Kullandığım Yazılımlar
-• **Oyun Motoru** - Unity <br>
-• **Piksel Çizimler** - Aseprite <br>
-• **Arayüz Tasarımı** - Figma <br>
+---
 
-## Projeler
-•**[Rainy Cafe](https://keddyy.itch.io/rainy-cafe)** - Unity ile geliştirmiş olduğum, çizimleri bana ait olan kafe yöntim simülasyonu oyunu <br>
-<br>
-<div align="center">
-  
-  ### Afiş Tasarımları
-<img width="25%" alt="Genshin Afiş" src="https://github.com/user-attachments/assets/1b35d1a6-d727-4c2b-a063-126d5f13a6b4" />
-<img width="25%" alt="your name afiş" src="https://github.com/user-attachments/assets/1dd896d2-b287-4bb7-b8b1-8c4ae2ebe145" /><br>
+## 🚀 Featured Projects
 
-<br>
+### ☕ Rainy Cafe
+2D cozy cafe game featuring custom pixel-art visuals, gameplay mechanics, and UI design.
+- ➡️ [Proje / GitHub veya itch.io Linkin]
 
-### Karakter Tasarımları
+### 🎨 UI Redesigns & Figma Prototypes
+Mobile and desktop UI/UX redesign concepts and interactive prototypes (e.g., Steam Store redesign, Kayıp Koloni menu).
+- ➡️ [Behance / Figma Linkin]
 
-<img width="160" height="160" alt="Sara walk buyuk" src="https://github.com/user-attachments/assets/b6789ea8-6526-4237-88b3-51214fcb86f0" />
-<img width="160" height="160" alt="Kardan adam walk buyuk" src="https://github.com/user-attachments/assets/b618add5-1451-489b-823b-203f94aef0a5" />
-<img width="160" height="160" alt="buz cadısı walk buyuk" src="https://github.com/user-attachments/assets/7b29879e-f450-4a74-a0ea-7f320e53c890" />
-<img width="160" height="160" alt="Tofu walk buyuk" src="https://github.com/user-attachments/assets/4b69f33c-4b49-45b6-97af-898c87c01c1a" /> <br>
+### 🪄 3D Modeling & Pixel Art
+3D weapon props modeled in Blender (Staff of Homa, Frieren's Staff) and original pixel art assets & animations.
+- ➡️ [Behance veya Galeri Linkin]
 
-<br>
+---
 
- ### Diğer
- 
-<img width="160" height="160" alt="seken top" src="https://github.com/user-attachments/assets/147f0ed5-5b20-4c45-bb54-37cd3db7f63b" />
-<img width="160" height="160" alt="Meyve-Sebzeler" src="https://github.com/user-attachments/assets/3a0d0e91-f06e-4822-be26-0207cdc087ec" />
+## 🛠️ Tech Stack & Tools
 
-</div>
- <br>
- <br>
- <br>
- <br>
- <br>
- 
-
-
-<!--
-**romrers/romrers** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Game Engines:** Unity (C#)
+- **Design & Prototyping:** Figma, UI/UX Design
+- **Art & 3D:** Blender, Pixel Art
+- **Version Control:** Git, GitHub
