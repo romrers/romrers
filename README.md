@@ -44,7 +44,7 @@ Toplu taşıma araçlarını bekleyerek puan kazandıran oyunlaştırma projesi 
 <img width=30% alt="newton1" src="https://github.com/user-attachments/assets/0c71a4b7-d1e1-46dd-9541-9e2bab908ac5" />
 <img width=30%" alt="Meyve-Sebzeler" src="https://github.com/user-attachments/assets/f7b18490-cd83-4e77-890b-b2c6ccef0408" /><br />
 <img width=30% " alt="seken top" src="https://github.com/user-attachments/assets/547b1cc8-9ef2-406d-be81-a34f71f01c3f" />
- <img width="320" height="320" alt="denizanasi" src="https://github.com/user-attachments/assets/56cfea6c-8c20-4444-bfae-991ff22bb659" />
+ <img width=30% alt="denizanasi" src="https://github.com/user-attachments/assets/56cfea6c-8c20-4444-bfae-991ff22bb659" />
 
 
 </p>
