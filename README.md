@@ -37,10 +37,10 @@ Toplu taşıma araçlarını bekleyerek puan kazandıran oyunlaştırma projesi 
 
 ### ✨ Pixel Art
 <p align="center">
-  <img width=30% alt="Sara walk buyuk" src="https://github.com/user-attachments/assets/2fe1592d-1ab0-4627-b19a-ea7d45390a39" />
-  <img width=30% alt="buz cadısı idle buyuk " src="https://github.com/user-attachments/assets/938fa849-7b57-446f-b00b-50ae329ce67b" /> <br />
-  <img width=30% alt="Kardan adam idle buyuk" src="https://github.com/user-attachments/assets/0ade6939-adaf-4b26-ac29-34a3d434f906" />
-  <img width=30% alt="Tofu idle buyuk" src="https://github.com/user-attachments/assets/0d0c1431-95a6-4d0b-a078-c367cafa85ee" /><br />
+  <img width=3% alt="Sara walk buyuk" src="https://github.com/user-attachments/assets/2fe1592d-1ab0-4627-b19a-ea7d45390a39" />
+  <img width=3% alt="buz cadısı idle buyuk " src="https://github.com/user-attachments/assets/938fa849-7b57-446f-b00b-50ae329ce67b" /> 
+  <img width=3% alt="Kardan adam idle buyuk" src="https://github.com/user-attachments/assets/0ade6939-adaf-4b26-ac29-34a3d434f906" />
+  <img width=3% alt="Tofu idle buyuk" src="https://github.com/user-attachments/assets/0d0c1431-95a6-4d0b-a078-c367cafa85ee" /><br />
 <img width=30% alt="newton1" src="https://github.com/user-attachments/assets/0c71a4b7-d1e1-46dd-9541-9e2bab908ac5" />
 <img width=30%" alt="Meyve-Sebzeler" src="https://github.com/user-attachments/assets/f7b18490-cd83-4e77-890b-b2c6ccef0408" /><br />
 <img width=30% " alt="seken top" src="https://github.com/user-attachments/assets/547b1cc8-9ef2-406d-be81-a34f71f01c3f" />
