@@ -29,8 +29,8 @@ Toplu taşıma araçlarını bekleyerek puan kazandıran oyunlaştırma projesi 
 </p>
 ### 🪄 Arayüz Tasarımları & Düzenlemeleri
 <p align="center">
-<img width=30% alt="Uzay temalı arayüz tasarımı" src="https://github.com/user-attachments/assets/5a44bb3d-ecce-431a-854d-02c59e55b0ff" />
-<img width=30%  alt="Steam mağaza tasarım düzenlemesi" src="https://github.com/user-attachments/assets/6e7fcbe3-fd13-4c18-b5f8-04cc70c0f5df" />
+<img width=40% alt="Uzay temalı arayüz tasarımı" src="https://github.com/user-attachments/assets/5a44bb3d-ecce-431a-854d-02c59e55b0ff" />
+<img width=40%  alt="Steam mağaza tasarım düzenlemesi" src="https://github.com/user-attachments/assets/6e7fcbe3-fd13-4c18-b5f8-04cc70c0f5df" />
 </p>
 3D weapon props modeled in Blender (Staff of Homa, Frieren's Staff) and original pixel art assets & animations.
 - ➡️ [Behance veya Galeri Linkin]
