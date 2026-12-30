@@ -57,4 +57,3 @@ Toplu taşıma araçlarını bekleyerek puan kazandıran oyunlaştırma projesi 
 - **Arayüz Tasarımı & Prototip:** Figma
 - **Çizim & 3D Tasarım:** Aseprite, Blender
 - **Görsel Düzenleme:** Affinity
-- **Version Control:** Git, GitHub
