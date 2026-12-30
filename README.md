@@ -16,7 +16,7 @@
 
 ### ☕ Rainy Cafe
 2D cozy cafe game featuring custom pixel-art visuals, gameplay mechanics, and UI design.
-- ➡️ [Proje / GitHub veya itch.io Linkin]
+- ➡️ [https://keddyy.itch.io/rainy-cafe]
 
 ### 🎨 UI Redesigns & Figma Prototypes
 Mobile and desktop UI/UX redesign concepts and interactive prototypes (e.g., Steam Store redesign, Kayıp Koloni menu).
