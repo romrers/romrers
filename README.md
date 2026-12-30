@@ -2,13 +2,13 @@
 <h1 align="center">Merhaba 👋, Ben Ömer Faruk</h1>
 
 <p align="center">
-  <b>🎮 Oyun Geliştirici & Tasarımcı • 🎨 UI/UX Tasarımı • ✨ Pixel Çizer</b>
+  <b>🎮 Oyun Geliştirici & Tasarımcı • 🎨 UI/UX Tasarımı • ✨ Pixel Çizim</b>
 </p>
 
 <p align="center">
-  I design and develop games, user interfaces, and pixel-art experiences.
+  Oyunlar , pixel art çizimler ve arayüz tasarımları yapıyorum.
   <br />
-  I'm passionate about UI/UX design (Figma), cozy games, and visual storytelling.
+  
 </p>
 
 ---
