@@ -16,7 +16,7 @@
 ## 💻 Projeler
 
 ### ☕ Rainy Cafe
-Çizimleri bana ait olan 2 Boyutlu kafe yönetim simülasyon oyunu
+2 Boyutlu kafe yönetim simülasyon oyunu
 - ➡️ https://github.com/romrers/Rainy-Cafe
 
 ### 🚌 Waitly
