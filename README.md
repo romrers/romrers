@@ -2,7 +2,7 @@
 <h1 align="center">Merhaba 👋, Ben Ömer Faruk</h1>
 
 <p align="center">
-  <b>🎮 Oyun Geliştirici & Tasarımcı • 🎨 UI/UX Tasarımı • ✨ Pixel Çizim</b>
+  <b>🎮 Oyun Geliştirme & Tasarım • 🎨 UI/UX Tasarımı • ✨ Pixel Çizim</b>
 </p>
  <br />
 <p align="center">
