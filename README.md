@@ -21,7 +21,7 @@
 
 ### 🚌 Waitly
 Toplu taşıma araçlarını bekleyerek puan kazandıran oyunlaştırma projesi prototipi
-- ➡️ https://www.figma.com/design/Y0EfaKzC5L8L38zw7ELOKO/waitly-v.0.1?node-id=0-1&t=uzKEcWudlrcD7bRA-1
+- ➡️ https://github.com/romrers/Waitly
 
 ### 🖼️ Afiş Tasarımları
 <p align="center">
